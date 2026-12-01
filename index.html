@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BGHMC Census Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Left side: logo and menu -->
+    <aside id="sidebar">
+      <div class="logo">
+        <img src="images/bghmc-logo.png" alt="BGHMC logo" />
+        <div>
+          <strong>BGHMC Census</strong>
+          <span>Census Dashboard</span>
+        </div>
+      </div>
+      <nav id="menu-links"></nav>
+    </aside>
+
+    <!-- Right side: page title, period picker and the page itself -->
+    <main>
+      <header class="top-bar">
+        <button id="menu-button">☰ Menu</button>
+        <div class="page-heading">
+          <small id="page-group"></small>
+          <h1 id="page-title"></h1>
+        </div>
+          <label class="period-picker">
+          Year
+          <select id="year"></select>
+        </label>
+        <label class="period-picker">
+          Month
+          <select id="period"></select>
+        </label>
+        <label class="period-picker" id="department-picker">
+          Department
+          <select id="department"></select>
+        </label>
+      </header>
+
+      <div id="content"></div>
+
+      <footer>
+        Source: 2026 Inpatient, Outpatient and Emergency Room census of Baguio General
+        Hospital and Medical Center. 
+      </footer>
+    </main>
+
+    <!-- Shapes used by the "out of 100" picture grids -->
+    <svg style="display: none">
+      <symbol id="shape-person" viewBox="0 0 20 24">
+        <circle cx="10" cy="5.5" r="4.5" />
+        <path d="M2 23v-6a8 8 0 0 1 16 0v6z" />
+      </symbol>
+      <symbol id="shape-bed" viewBox="0 0 24 18">
+        <rect x="0" y="0" width="3" height="18" rx="1" />
+        <rect x="0" y="9" width="24" height="5" rx="2" />
+        <rect x="21" y="9" width="3" height="9" rx="1" />
+        <circle cx="6.5" cy="6" r="3" />
+        <rect x="10" y="4" width="14" height="5" rx="2" />
+      </symbol>
+      <symbol id="shape-baby" viewBox="0 0 20 22">
+        <circle cx="10" cy="8" r="7" />
+        <path d="M3 22a7 6 0 0 1 14 0z" />
+      </symbol>
+    </svg>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
